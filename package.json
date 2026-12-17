@@ -1,0 +1,12 @@
+{
+  "name": "envguard",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI that checks your .env against .env.example before it bites you in CI or production.",
+  "bin": { "envguard": "bin/envguard.js" },
+  "main": "src/check.js",
+  "files": ["bin", "src"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["dotenv", "env", "environment", "config", "cli", "ci", "validation"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
