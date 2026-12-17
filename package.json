@@ -2,11 +2,37 @@
   "name": "envguard",
   "version": "0.1.0",
   "description": "Zero-dependency CLI that checks your .env against .env.example before it bites you in CI or production.",
-  "bin": { "envguard": "bin/envguard.js" },
+  "bin": {
+    "envguard": "bin/envguard.js"
+  },
   "main": "src/check.js",
-  "files": ["bin", "src"],
-  "scripts": { "test": "node --test" },
-  "keywords": ["dotenv", "env", "environment", "config", "cli", "ci", "validation"],
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "dotenv",
+    "env",
+    "environment",
+    "config",
+    "cli",
+    "ci",
+    "validation"
+  ],
   "license": "MIT",
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hamadalkazemi2013/envguard.git"
+  },
+  "homepage": "https://github.com/hamadalkazemi2013/envguard#readme",
+  "bugs": {
+    "url": "https://github.com/hamadalkazemi2013/envguard/issues"
+  },
+  "author": "Hamad Alkazemi"
 }
